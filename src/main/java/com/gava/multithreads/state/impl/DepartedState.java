@@ -1,7 +1,7 @@
 package com.gava.multithreads.state.impl;
 
-import com.gava.multithreads.state.PlaneState;
 import com.gava.multithreads.entity.Plane;
+import com.gava.multithreads.state.PlaneState;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 

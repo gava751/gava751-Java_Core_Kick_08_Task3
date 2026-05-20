@@ -1,9 +1,8 @@
 package com.gava.multithreads.entity;
 
-import com.gava.multithreads.state.impl.DepartedState;
 import com.gava.multithreads.state.PlaneState;
+import com.gava.multithreads.state.impl.DepartedState;
 import com.gava.multithreads.state.impl.WaitingState;
-
 import java.util.Objects;
 import java.util.concurrent.Callable;
 

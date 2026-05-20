@@ -1,13 +1,12 @@
 package com.gava.multithreads.singleton;
 
 import com.gava.multithreads.entity.Gate;
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
-
 import java.util.ArrayDeque;
 import java.util.Deque;
 import java.util.concurrent.locks.Condition;
 import java.util.concurrent.locks.ReentrantLock;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 public class Airport {
     private static final Logger logger = LogManager.getLogger(Airport.class);
@@ -21,10 +20,6 @@ public class Airport {
     private int currentTerminalPassengers = 0;
 
     private Airport() {
-    }
-
-    private static class AirportHolder {
-        private static final Airport INSTANCE = new Airport();
     }
 
     public static Airport getInstance() {
@@ -83,5 +78,9 @@ public class Airport {
         } finally {
             lock.unlock();
         }
+    }
+
+    private static class AirportHolder {
+        private static final Airport INSTANCE = new Airport();
     }
 }

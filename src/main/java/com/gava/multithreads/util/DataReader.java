@@ -1,7 +1,6 @@
 package com.gava.multithreads.util;
 
 import com.gava.multithreads.exception.AirportException;
-
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.HashMap;

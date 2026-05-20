@@ -1,13 +1,12 @@
 package com.gava.multithreads.state.impl;
 
-import com.gava.multithreads.state.PlaneState;
 import com.gava.multithreads.entity.Gate;
 import com.gava.multithreads.entity.Plane;
 import com.gava.multithreads.singleton.Airport;
+import com.gava.multithreads.state.PlaneState;
+import java.util.concurrent.TimeUnit;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-
-import java.util.concurrent.TimeUnit;
 
 public class WaitingState implements PlaneState {
 
